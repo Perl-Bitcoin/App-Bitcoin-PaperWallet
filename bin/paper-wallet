@@ -203,11 +203,11 @@ A number of compat addresses to generate, by default 1.
 
 =item -s [NUMBER], --segwit_addrs [NUMBER]
 
-A number of segwit addresses to generate, by default 0.
+A number of segwit addresses to generate, by default 3.
 
 =item -t [NUMBER], --taproot_addrs [NUMBER]
 
-A number of taproot addresses to generate, by default 3.
+A number of taproot addresses to generate, by default 0.
 
 =item -n [STRING], --network [STRING]
 

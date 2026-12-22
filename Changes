@@ -1,6 +1,7 @@
 Revision history for Perl extension App::Bitcoin::PaperWallet.
 
 {{$NEXT}}
+	- revert back to generating segwit addresses by default
 	- update documentation
 
 1.15 Mon Dec 15, 2025
